@@ -324,6 +324,8 @@ Projects that are using ZK-technology.
 * [EthSnarks](https://github.com/HarryR/ethsnarks) - a collection of zkSNARK circuits and supporting libraries to use them with Ethereum smart contracts.
 * [Fusion](https://github.com/leonardoalt/fusion#readme) - Ethereum zkRollup written in Rust and focuses on performance, modularity, and applying Verifiable Computation proof systems.
 
+* [AegisProof-mini](https://github.com/zenoamo/AegisProof-mini) - experimental Groth16 reference implementation with a zero-knowledge learning prototype that proves accuracy thresholds without revealing exact accuracy or weights.
+
 ##### Whitepapers
 List of whitepapers to the described projects.
 * [Mina](https://minaprotocol.com/wp-content/uploads/technicalWhitepaper.pdf)
